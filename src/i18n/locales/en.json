@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "contact": "Contact",
+    "customerPanel": "Customer Panel",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Professional Business Platform",
+    "subtitle": "Streamline your business operations with our comprehensive management system",
+    "description": "Secure, scalable, and user-friendly platform designed for modern businesses. Manage users, automate processes, and grow your operations efficiently.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "auth": {
+    "login": "Log In",
+    "logout": "Logout",
+    "email": "Email Address",
+    "password": "Password",
+    "loginButton": "Sign In",
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to access your account",
+    "invalidCredentials": "Invalid credentials",
+    "loginSuccess": "Login successful"
+  },
+  "dashboard": {
+    "title": "Customer Dashboard",
+    "welcome": "Welcome to your dashboard",
+    "overview": "Overview",
+    "socialAutomation": "Social Automation",
+    "mailAgent": "MailAgent",
+    "settings": "Settings"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "userManagement": "User Management",
+    "addUser": "Add New User",
+    "userList": "User List",
+    "permissions": "Permissions",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "about": {
+    "title": "About Our Company",
+    "subtitle": "Building the future of business management",
+    "description": "We are a team of dedicated professionals committed to providing innovative solutions for modern businesses. Our platform combines cutting-edge technology with user-friendly design to help organizations streamline their operations and achieve their goals.",
+    "mission": "Our Mission",
+    "missionText": "To empower businesses with intelligent automation and comprehensive management tools that drive growth and efficiency.",
+    "vision": "Our Vision",
+    "visionText": "To become the leading platform for business automation and user management worldwide."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "name": "Full Name",
+    "email": "Email Address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "info": "Contact Information",
+    "address": "Address",
+    "phone": "Phone",
+    "success": "Message sent successfully!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "warning": "Warning",
+    "info": "Information"
+  }
+}

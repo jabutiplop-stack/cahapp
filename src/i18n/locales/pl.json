@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Strona Główna",
+    "about": "O Nas",
+    "contact": "Kontakt",
+    "customerPanel": "Panel Klienta",
+    "logout": "Wyloguj"
+  },
+  "hero": {
+    "title": "Profesjonalna Platforma Biznesowa",
+    "subtitle": "Usprawnij działanie swojej firmy dzięki naszemu kompleksowemu systemowi zarządzania",
+    "description": "Bezpieczna, skalowalna i przyjazna użytkownikowi platforma zaprojektowana dla nowoczesnych firm. Zarządzaj użytkownikami, automatyzuj procesy i rozwijaj swoją działalność efektywnie.",
+    "getStarted": "Rozpocznij",
+    "learnMore": "Dowiedz się więcej"
+  },
+  "auth": {
+    "login": "Zaloguj",
+    "logout": "Wyloguj",
+    "email": "Adres Email",
+    "password": "Hasło",
+    "loginButton": "Zaloguj się",
+    "loginTitle": "Witamy z powrotem",
+    "loginSubtitle": "Zaloguj się, aby uzyskać dostęp do swojego konta",
+    "invalidCredentials": "Nieprawidłowe dane logowania",
+    "loginSuccess": "Pomyślne logowanie"
+  },
+  "dashboard": {
+    "title": "Panel Klienta",
+    "welcome": "Witamy w Twoim panelu",
+    "overview": "Przegląd",
+    "socialAutomation": "Automatyzacja Social Media",
+    "mailAgent": "Agent Mailowy",
+    "settings": "Ustawienia"
+  },
+  "admin": {
+    "title": "Panel Administratora",
+    "userManagement": "Zarządzanie Użytkownikami",
+    "addUser": "Dodaj Nowego Użytkownika",
+    "userList": "Lista Użytkowników",
+    "permissions": "Uprawnienia",
+    "name": "Imię",
+    "email": "Email",
+    "role": "Rola",
+    "actions": "Akcje",
+    "edit": "Edytuj",
+    "delete": "Usuń",
+    "save": "Zapisz",
+    "cancel": "Anuluj"
+  },
+  "about": {
+    "title": "O Naszej Firmie",
+    "subtitle": "Budujemy przyszłość zarządzania biznesem",
+    "description": "Jesteśmy zespołem oddanych profesjonalistów zobowiązanych do dostarczania innowacyjnych rozwiązań dla nowoczesnych firm. Nasza platforma łączy najnowocześniejszą technologię z przyjaznym dla użytkownika projektem, aby pomóc organizacjom usprawnić ich działania i osiągnąć cele.",
+    "mission": "Nasza Misja",
+    "missionText": "Wspieranie firm inteligentną automatyzacją i kompleksowymi narzędziami zarządzania, które napędzają wzrost i efektywność.",
+    "vision": "Nasza Wizja",
+    "visionText": "Stać się wiodącą platformą automatyzacji biznesowej i zarządzania użytkownikami na całym świecie."
+  },
+  "contact": {
+    "title": "Skontaktuj się z nami",
+    "subtitle": "Skontaktuj się z naszym zespołem",
+    "name": "Pełne Imię",
+    "email": "Adres Email",
+    "subject": "Temat",
+    "message": "Wiadomość",
+    "send": "Wyślij Wiadomość",
+    "info": "Informacje Kontaktowe",
+    "address": "Adres",
+    "phone": "Telefon",
+    "success": "Wiadomość została wysłana pomyślnie!"
+  },
+  "common": {
+    "loading": "Ładowanie...",
+    "error": "Wystąpił błąd",
+    "success": "Sukces!",
+    "warning": "Ostrzeżenie",
+    "info": "Informacja"
+  }
+}
