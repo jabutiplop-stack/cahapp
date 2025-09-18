@@ -12,6 +12,7 @@ import { About } from "./pages/About";
 import { Contact } from "./pages/Contact";
 import { Login } from "./pages/Login";
 import { Dashboard } from "./pages/Dashboard";
+import { Information } from "./pages/Information";
 import { AdminPanel } from "./pages/AdminPanel";
 import { SocialAutomation } from "./pages/SocialAutomation";
 import { MailAgent } from "./pages/MailAgent";
@@ -59,7 +60,12 @@ const App = () => (
                 <DashboardLayout />
               </ProtectedRoute>
             }>
-              <Route index element={<Dashboard />} />
+              <Route index element={
+                <AdminRoute>
+                  <Dashboard />
+                </AdminRoute>
+              } />
+              <Route path="information" element={<Information />} />
               <Route path="social" element={
                 <PermissionRoute permission="socialAutomation">
                   <SocialAutomation />

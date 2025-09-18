@@ -12,7 +12,8 @@ import {
   Mail, 
   Share2, 
   LogOut,
-  Shield
+  Shield,
+  Info
 } from 'lucide-react';
 
 export const DashboardLayout: React.FC = () => {
@@ -23,7 +24,8 @@ export const DashboardLayout: React.FC = () => {
   const isActive = (path: string) => location.pathname === path;
 
   const sidebarItems = [
-    { path: '/dashboard', label: t('dashboard.overview'), icon: Home, show: true },
+    { path: '/dashboard', label: t('dashboard.overview'), icon: Home, show: isAdmin },
+    { path: '/dashboard/information', label: 'Information', icon: Info, show: true },
     { path: '/dashboard/social', label: t('dashboard.socialAutomation'), icon: Share2, show: hasPermission('socialAutomation') },
     { path: '/dashboard/mail', label: t('dashboard.mailAgent'), icon: Mail, show: hasPermission('mailAgent') },
     { path: '/dashboard/admin', label: t('admin.title'), icon: Shield, show: isAdmin },
