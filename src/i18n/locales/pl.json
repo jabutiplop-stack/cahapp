@@ -16,7 +16,7 @@
   "auth": {
     "login": "Zaloguj",
     "logout": "Wyloguj",
-    "email": "Adres Email",
+    "email": "Login",
     "password": "Hasło",
     "loginButton": "Zaloguj się",
     "loginTitle": "Witamy z powrotem",

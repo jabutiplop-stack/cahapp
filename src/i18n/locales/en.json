@@ -16,7 +16,7 @@
   "auth": {
     "login": "Log In",
     "logout": "Logout",
-    "email": "Email Address",
+    "email": "Login",
     "password": "Password",
     "loginButton": "Sign In",
     "loginTitle": "Welcome Back",
